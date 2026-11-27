@@ -1,0 +1,16 @@
+{
+  "name": "functools",
+  "version": "1.0.0",
+  "title": "مكتبة functools للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (functools).",
+  "entry": "functools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "functools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-functools"
+}
