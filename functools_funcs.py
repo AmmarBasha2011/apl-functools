@@ -6,6 +6,10 @@ Transpiles Arabic keywords to Python functools module
 FUNCTOOLS_FUNCS = {
     "كاش_مؤقت_دالة": "functools.lru_cache",
     "اختصر_دالة": "functools.reduce",
+    "تغليف_دالة": "functools.wraps",
+    "جزئي_دالة": "functools.partial",
+    "كاش_بلا_حد": "functools.cache",
+    "مقارن_بالعكس": "functools.cmp_to_key",
 }
 
 FUNCTOOLS_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(FUNCTOOLS_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
