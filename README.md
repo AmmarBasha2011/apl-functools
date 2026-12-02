@@ -24,6 +24,10 @@
 |---|---|---|
 | `كاش_مؤقت_دالة` | `functools.lru_cache` | دالة |
 | `اختصر_دالة` | `functools.reduce` | دالة |
+| `تغليف_دالة` | `functools.wraps` | دالة |
+| `جزئي_دالة` | `functools.partial` | دالة |
+| `كاش_بلا_حد` | `functools.cache` | دالة |
+| `مقارن_بالعكس` | `functools.cmp_to_key` | دالة |
 
 ## الملفات
 
